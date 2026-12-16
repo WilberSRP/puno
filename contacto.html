@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto · Puno y el Titicaca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><span></span> Puno · Titicaca</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="lago.html">Lago Titicaca</a>
+      <a href="uros.html">Islas de los Uros</a>
+      <a href="danzas.html">Danzas de Puno</a>
+      <a class="activo" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h2>Escríbenos por WhatsApp</h2>
+      <p>El formulario abre un chat con tu mensaje. Cambia el número <strong>51987654321</strong> en <code>js/sitio.js</code> por el tuyo, con código de país y sin el signo +.</p>
+    </div>
+    <form class="formulario" id="contacto">
+      <input name="nombre" type="text" required placeholder="Tu nombre" autocomplete="name">
+      <input name="tema" type="text" required placeholder="Tema: lago, Uros o danzas">
+      <textarea name="mensaje" rows="4" required placeholder="¿Qué quieres saber?"></textarea>
+      <button type="submit">Enviar por WhatsApp</button>
+    </form>
+  </main>
+
+  <footer>
+    <p><strong>Puno · Lago Titicaca</strong></p>
+    <p><a href="index.html">Volver al inicio</a></p>
+  </footer>
+  <a class="whatsapp" data-whatsapp href="https://wa.me/51987654321" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C9.4 3 4.03 8.37 4.03 14.98c0 2.1.55 4.15 1.6 5.95L4 29l8.24-1.58a11.9 11.9 0 0 0 3.77.6h.01c6.61 0 11.98-5.37 11.98-11.98C27.99 8.37 22.62 3 16.01 3zm6.95 16.95c-.29.82-1.7 1.57-2.37 1.67-.61.09-1.38.13-2.23-.14-.51-.16-1.17-.38-2.02-.74-3.55-1.53-5.86-5.1-6.04-5.34-.18-.24-1.45-1.93-1.45-3.68 0-1.75.92-2.61 1.24-2.97.33-.36.72-.45.96-.45.24 0 .48 0 .69.01.22.01.52-.08.81.62.29.71 1 2.45 1.09 2.63.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.36.37-.16.72.21.36.93 1.53 2 2.48 1.37 1.22 2.53 1.6 2.89 1.78.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.81-.18.33.12 2.1 1 2.46 1.18.36.18.6.27.69.42.09.15.09.87-.2 1.69z"/></svg>
+  </a>
+  <script src="js/sitio.js"></script>
+</body>
+</html>
